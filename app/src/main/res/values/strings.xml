@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Dakly</string>
+    <string name="channel_sync_name">Mail sync</string>
+    <string name="channel_sync_desc">New mail notifications from your Mailflare server</string>
+    <string name="channel_outbox_name">Outbox</string>
+    <string name="channel_outbox_desc">Sending progress and failed sends</string>
+    <string name="notif_action_mark_read">Mark read</string>
+    <string name="notif_action_delete">Delete</string>
+    <string name="notif_action_trash">Delete</string>
+    <string name="notif_channel_new_mail">New mail</string>
+    <string name="notif_channel_new_mail_desc">New mail from your Mailflare server</string>
+    <string name="notif_channel_send_status">Sending</string>
+    <string name="notif_channel_send_status_desc">Outbox progress and failed sends</string>
+</resources>

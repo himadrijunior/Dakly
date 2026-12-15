@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <exclude domain="sharedpref" path="dakly_keyset_prefs.xml" />
+    <exclude domain="sharedpref" path="dakly_master_key_prefs.xml" />
+    <exclude domain="database" path="attachments.db" />
+</full-backup-content>

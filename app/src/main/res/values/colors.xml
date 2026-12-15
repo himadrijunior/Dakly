@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="dakly_bg">#F4F5F7</color>
+    <color name="dakly_splash_bg">#05070D</color>
+    <color name="dakly_nav_pill">#0B0D10</color>
+    <color name="dakly_gradient_start">#00E5FF</color>
+    <color name="dakly_gradient_mid">#0A5AF6</color>
+    <color name="dakly_gradient_end">#0414F0</color>
+    <color name="ic_launcher_background">#0B0D10</color>
+</resources>

@@ -1,0 +1,20 @@
+Dakly is a free and open-source Android email client for Mailflare, the
+self-hosted email platform. Connect Dakly to your own Mailflare server and
+get a fast, premium, native mail experience — no web wrapper, no ads, no
+tracking.
+
+Sign in with your server address, email, and password. If your account has
+two-factor authentication, Dakly asks for your code; otherwise you go
+straight to your inbox.
+
+Features:
+- Real-time sync with your Mailflare server over JMAP
+- Offline reading from an on-device cache
+- Multiple accounts and identities
+- Rich compose with attachments, drafts, and an outbox that retries
+- Smart actions: copy one-time codes straight from the inbox
+- Deep appearance customization: themes, accent colors, density, swipe actions
+- Privacy controls: remote-image blocking, biometric app lock
+- No Firebase, no trackers — your mail stays between you and your server
+
+Dakly is a product of Invokeil Tech and is licensed under GPL-3.0.

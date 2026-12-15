@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Post-splash theme: the app renders its own Compose surface.
+         Parent MUST be an AppCompat descendant: MainActivity extends
+         AppCompatActivity (BiometricPrompt) and installSplashScreen()
+         hands off to this theme — a framework Material parent throws
+         "You need to use a Theme.AppCompat theme (or descendant)" at onCreate. -->
+    <style name="Theme.Dakly" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowBackground">@color/dakly_bg</item>
+        <item name="android:statusBarColor">@color/dakly_bg</item>
+        <item name="android:navigationBarColor">@color/dakly_bg</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <!--
+        Splash facade (owner rule): ONLY dakly-loader.svg, centered, on the
+        dark canvas from the Stitch splash design. No wordmark, no badges.
+        The androidx splashscreen library requires this parent chain, and
+        postSplashScreenTheme hands over to Theme.Dakly.
+    -->
+    <style name="Theme.Dakly.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/dakly_splash_bg</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/dakly_loader</item>
+        <item name="windowSplashScreenAnimationDuration">800</item>
+        <item name="postSplashScreenTheme">@style/Theme.Dakly</item>
+    </style>
+</resources>
