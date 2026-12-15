@@ -1,5 +1,6 @@
 name: Unpack source
 on:
+  workflow_dispatch:
   push:
     paths: ["dakly-source.zip"]
 permissions:
