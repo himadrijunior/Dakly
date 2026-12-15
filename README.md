@@ -65,7 +65,7 @@ APKs land in `app/build/outputs/apk/<flavor>/debug/`.
 
 ## Tech stack
 
-Kotlin · Jetpack Compose · Room · WorkManager · JMAP · Material 3
+Kotlin · Jetpack Compose · Room · WorkManager · JMAP
 
 ## Contributing
 
