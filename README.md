@@ -20,7 +20,7 @@
 
 ## What is Dakly?
 
-**Dakly** is a native Android email app built for [Mailflare](https://github.com/hieunc229/mailflare), the self-hosted email platform. If you run your own Mailflare server, Dakly connects straight to it over **JMAP (RFC 8620/8621)** — no proxy, no third-party push service, no analytics.
+**Dakly** is a native Android email app built for [Mailflare](https://github.com/coworkinc/mailflare), the self-hosted email platform. If you run your own Mailflare server, Dakly connects straight to it over **JMAP (RFC 8620/8621)** — no proxy, no third-party push service, no analytics.
 
 - **Product of** [Invokeil Tech](https://dakly.invokeil.bond)
 - **Package:** `cfd.invokeil.mail`
@@ -75,6 +75,7 @@ Security reports: see [SECURITY.md](SECURITY.md).
 ## Credits
 
 Created by **Himadri Shekhor Roy** ([@himadrijunior](https://github.com/himadrijunior)), Invokeil Tech.
+Built for [Mailflare](https://github.com/coworkinc/mailflare) by [Cowork Inc.](https://cowork.inc/) — Dakly is an unofficial community client, not affiliated with or endorsed by Cowork Inc.
 See [CONTRIBUTORS.md](CONTRIBUTORS.md).
 
 ## License
